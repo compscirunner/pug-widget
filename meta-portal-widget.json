@@ -6,5 +6,6 @@
   "aspect": "16:9",
   "author": "Video: Pixabay (royalty-free); packaged for Portal by compscirunner",
   "homepage": "https://pixabay.com/videos/dog-pet-animal-cute-puppy-collar-356960/",
+  "screenshots": ["screenshot.jpg"],
   "permissions": []
 }
