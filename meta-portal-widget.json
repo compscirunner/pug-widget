@@ -1,0 +1,10 @@
+{
+  "name": "Pug",
+  "description": "A pug. A 9-second loop, chroma-keyed onto a clean white background.",
+  "url": "https://leafrobotics.dev/pug-widget/",
+  "dwellSec": 30,
+  "aspect": "16:9",
+  "author": "Video: Pixabay (royalty-free); packaged for Portal by compscirunner",
+  "homepage": "https://pixabay.com/videos/dog-pet-animal-cute-puppy-collar-356960/",
+  "permissions": []
+}
